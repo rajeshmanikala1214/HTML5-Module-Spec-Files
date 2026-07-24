@@ -59,11 +59,8 @@ module.exports = function(config) {
     sonarQubeUnitReporter: {
     sonarQubeVersion: "LATEST",
     outputFile: "reports/test-execution.xml",
-    overrideTestDescription: true,     // ← REQUIRED: use module name as the path
-    testPaths: ["webapp/test"],
-    testFilePattern: ".spec.js",
     useBrowserName: false
-    },
+},
 
     port: 9876,
     hostname: containerIp,
