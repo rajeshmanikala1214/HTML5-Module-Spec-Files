@@ -36,7 +36,7 @@ module.exports = function(config) {
       'webapp/!(test)/**/*.js': ['coverage']
     },
 
-    reporters: ['progress', 'coverage', 'junit', 'sonarGeneric'],
+    reporters: ['progress', 'coverage', 'junit', 'sonarqubeUnit'],
 
     coverageReporter: {
       dir: 'reports',
