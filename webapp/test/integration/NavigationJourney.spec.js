@@ -6,13 +6,11 @@ sap.ui.define([
 ], function(opaTest) {
     "use strict";
 
-    QUnit.module("Navigation Journey");
+    QUnit.module("webapp/test/integration/NavigationJourney.spec.js");
 
-    // TC-013: OPA5 integration test — intentionally fails due to Chrome 94 + latest UI5 incompatibility
-    // This demonstrates failure reporting in the XML
     opaTest("Should see the initial page of the app", function(Given, When, Then) {
         Given.iStartMyApp();
-        Then.onView1.iShouldSeeTheApp();
+        Then.onTheAppPage.iShouldSeeTheApp();
         Then.iTeardownMyApp();
     });
 });
